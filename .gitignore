@@ -1,0 +1,29 @@
+# Ignore all environment files
+.env
+.env.*
+!.env.example
+!.env.prefilled.example
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE/project files
+.vscode/
+.idea/
+
+# Byte-compiled
+*.pyc
